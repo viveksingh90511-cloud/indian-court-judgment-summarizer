@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+spacy
+transformers
+torch
+scikit-learn
+pypdf
+pandas
+numpy
+httpx
+pytest
+
