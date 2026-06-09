@@ -13,6 +13,14 @@ pinned: false
 
 An AI-powered legal-tech application designed to automatically summarize lengthy Indian court judgments into concise, plain-language summaries (approx. 500 words) while extracting key legal entities.
 
+## 🌐 Live Demo
+
+🔗 **Try it now:** [https://indian-court-cmo9kvbtvyeoo3zbw8mhiv.streamlit.app/](https://indian-court-cmo9kvbtvyeoo3zbw8mhiv.streamlit.app/)
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://indian-court-cmo9kvbtvyeoo3zbw8mhiv.streamlit.app/)
+
+---
+
 ## ✨ Key Features
 * **Hybrid Summarization Pipeline**: Compresses long judgments (30–40 pages) using TF-IDF sentence scoring (extractive) followed by deep learning seq2seq models (abstractive) to generate human-like summaries.
 * **Custom Legal NER (Named Entity Recognition)**: Custom rules and matchers built on spaCy to extract:
